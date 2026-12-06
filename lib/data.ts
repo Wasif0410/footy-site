@@ -91,6 +91,7 @@ export type Formula = {
   // the 7v7 rule: the fair share of minutes, how much more a minute past it is expected to bring, and the team lines
   fair_share_min?: number; over_share?: number; team_goal_for?: number; team_goal_against?: number;
   clean_spell?: Record<string, number>; goal?: Record<string, number>;
+  clean_spell_by_minutes?: boolean;   // from 20 Nov: less than the fair share still earns its part of the bonus
 };
 
 export type Site = {
