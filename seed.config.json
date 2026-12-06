@@ -75,6 +75,20 @@
         "us": 3,
         "them": 5
       }
+    },
+    "nov20": {
+      "opponent": "Vibes FC",
+      "competition": "Rec League",
+      "venue": "The Dome",
+      "video": {
+        "youtube": "M34NnMVhx1M",
+        "offset": 0,
+        "local": "http://localhost:8766/api/matches/nov20/video"
+      },
+      "score": {
+        "us": 4,
+        "them": 0
+      }
     }
   },
   "exclude_matches": [
@@ -83,7 +97,8 @@
     "oct30test",
     "nov06test",
     "nov06s",
-    "nov13test"
+    "nov13test",
+    "nov20test"
   ],
   "photos": true,
   "clips": true,
